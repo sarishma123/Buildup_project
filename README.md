@@ -20,7 +20,7 @@ The platform provides access to safety resources, emergency contacts, community-
 - **Responsive Design:** Access the platform across desktop, tablet, and mobile devices.
 - **Accessibility:** Designed with usability and accessibility considerations in mind.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |---|---|
