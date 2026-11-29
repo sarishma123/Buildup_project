@@ -108,7 +108,7 @@ Safe Sadak is designed with user privacy and responsible safety practices in min
 - Voice recognition depends on browser and device support.
 - Location and reporting features should be tested before relying on them.
 
-## ⚠️ Important Disclaimer
+##  Important Disclaimer
 
 Safe Sadak is an educational project and is not an officially affiliated emergency response service.
 
