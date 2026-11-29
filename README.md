@@ -78,7 +78,7 @@ Visit the local URL displayed in your terminal, usually:
 http://localhost:5173
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 SafeSadak/
