@@ -5,6 +5,7 @@
 The platform provides access to safety resources, emergency contacts, community-based unsafe-area reporting, and location-based SOS message preparation. It aims to make essential safety information more accessible through a simple, responsive, and user-friendly interface.
 
 > **Note:** Safe Sadak is an educational frontend project. It does not replace official emergency services or guarantee personal safety.
+> it will help to provide the safe path for the women
 
 ##  Features
 
